@@ -2429,5 +2429,527 @@
             "summary": "The AI model's final recommendation is **APPROVED** with a calculated default risk of **24.01%**. The decision was primarily driven by strong positive credit factors that significantly outweigh the risks. The most significant factor was the applicant's **debt-to-income ratio** (value: 14.31), which accounted for 25.6% of the decision weight. This was balanced by the **interest rate** (value: 14), which provided a strong counter-weight. Please review the detailed factor analysis and applicant data before making a final decision."
         },
         "log_timestamp_utc": "2025-08-14T00:06:06.323354"
+    },
+    {
+        "loan_application": {
+            "ssn_last4": "1234",
+            "loan_amnt": 30000.0,
+            "term": "36 months",
+            "int_rate": 14,
+            "installment": 1025.33,
+            "grade": "B",
+            "emp_length": "7 years",
+            "home_ownership": "MORTGAGE",
+            "annual_inc": 120000.0,
+            "verification_status": "Verified",
+            "purpose": "debt_consolidation",
+            "dti": 15.25,
+            "pub_rec": 0,
+            "revol_bal": 15686.0,
+            "revol_util": 58.3,
+            "total_acc": 25,
+            "applicant_name": "John",
+            "dob": "1983-07-13",
+            "address_street": "95 Morgan St",
+            "address_apt": "APT 6L",
+            "address_city": "Stamford",
+            "address_county": "Fairfield",
+            "address_state": "Connecticut",
+            "address_zip": "06905",
+            "employment_status": "Employed",
+            "employer": "fundae",
+            "employer_address": "456 Business Road, Stamford",
+            "existing_monthly_debt": 500.0,
+            "fico_range_low": 720,
+            "fico_range_high": 724,
+            "inquiries_6m": 1,
+            "revolving_balance": 15686.0,
+            "revolving_utilization": 58.3,
+            "delinquencies_2y": 0,
+            "public_record_bankruptcies": 0,
+            "total_accounts": 25,
+            "verified_income": 89552,
+            "tax_form_type": "W2",
+            "open_acc": 0
+        },
+        "document_extracted": {},
+        "decision": "Manual Review",
+        "risk_score_probability": 0.45945465564727783,
+        "explanation": {
+            "decision": "Manual Review",
+            "recommendation_label": "Leaning Approve",
+            "risk_score": 0.45945465564727783,
+            "positive_factors": [
+                {
+                    "factor": "Interest Rate",
+                    "value": "14",
+                    "impact": 20.708296942994796
+                },
+                {
+                    "factor": "Installment",
+                    "value": "1025.33",
+                    "impact": 10.369197540220112
+                },
+                {
+                    "factor": "Loan Amount",
+                    "value": "30000.0",
+                    "impact": 9.618152223988373
+                }
+            ],
+            "negative_factors": [
+                {
+                    "factor": "FICO Score",
+                    "value": "720",
+                    "impact": 17.661072141764137
+                },
+                {
+                    "factor": "Revolving Utilization",
+                    "value": "58.3",
+                    "impact": 10.964247906812465
+                },
+                {
+                    "factor": "Inquiries Last 6 Months",
+                    "value": "N/A",
+                    "impact": 8.601094222470072
+                }
+            ],
+            "summary": "The AI model's final recommendation is **LEANING APPROVE** with a calculated default risk of **45.95%**. The risk score falls into a moderate range, indicating a mix of positive and negative factors that require underwriter attention. The model leans towards approval, but key risk factors prevent a fully automated decision. The most significant factor was the applicant's **fico score** (value: 720), which accounted for 17.7% of the decision weight. This was balanced by the **interest rate** (value: 14), which provided a strong counter-weight. Please review the detailed factor analysis and applicant data before making a final decision."
+        },
+        "log_timestamp_utc": "2025-08-15T22:13:24.636568"
+    },
+    {
+        "loan_application": {
+            "ssn_last4": "5678",
+            "loan_amnt": 5000.0,
+            "term": "36 months",
+            "int_rate": 14,
+            "installment": 170.89,
+            "grade": "B",
+            "emp_length": "6 years",
+            "home_ownership": "MORTGAGE",
+            "annual_inc": 119998.0,
+            "verification_status": "Verified",
+            "purpose": "debt_consolidation",
+            "dti": 6.71,
+            "pub_rec": 0,
+            "revol_bal": 15686.0,
+            "revol_util": 58.3,
+            "total_acc": 25,
+            "applicant_name": "Max",
+            "dob": "1988-08-17",
+            "address_street": "83 Morgan St",
+            "address_apt": "APT 5J",
+            "address_city": "Stamford",
+            "address_county": "Fairfield",
+            "address_state": "Connecticut",
+            "address_zip": "06905",
+            "employment_status": "Employed",
+            "employer": "Capgemini",
+            "employer_address": "Stamford",
+            "existing_monthly_debt": 500.0,
+            "fico_range_low": 650,
+            "fico_range_high": 654,
+            "inquiries_6m": 4,
+            "revolving_balance": 8500.0,
+            "revolving_utilization": 75.1,
+            "delinquencies_2y": 1,
+            "public_record_bankruptcies": 1,
+            "total_accounts": 15,
+            "verified_income": 80615,
+            "tax_form_type": "W2",
+            "open_acc": 0
+        },
+        "document_extracted": {},
+        "decision": "Manual Review",
+        "risk_score_probability": 0.4893413782119751,
+        "explanation": {
+            "decision": "Manual Review",
+            "recommendation_label": "Leaning Approve",
+            "risk_score": 0.4893413782119751,
+            "positive_factors": [
+                {
+                    "factor": "FICO Score",
+                    "value": "650",
+                    "impact": 17.30703029725415
+                },
+                {
+                    "factor": "Interest Rate",
+                    "value": "14",
+                    "impact": 12.450505560013214
+                },
+                {
+                    "factor": "Loan Amount",
+                    "value": "5000.0",
+                    "impact": 10.168805465545358
+                }
+            ],
+            "negative_factors": [
+                {
+                    "factor": "Debt-to-Income Ratio",
+                    "value": "6.71",
+                    "impact": 21.25719006022325
+                },
+                {
+                    "factor": "Installment",
+                    "value": "170.89",
+                    "impact": 13.204631145481901
+                },
+                {
+                    "factor": "Verification Status",
+                    "value": "Verified",
+                    "impact": 4.892430018942647
+                }
+            ],
+            "summary": "The AI model's final recommendation is **LEANING APPROVE** with a calculated default risk of **48.93%**. The risk score falls into a moderate range, indicating a mix of positive and negative factors that require underwriter attention. The model leans towards approval, but key risk factors prevent a fully automated decision. The most significant factor was the applicant's **debt-to-income ratio** (value: 6.71), which accounted for 21.3% of the decision weight. This was balanced by the **fico score** (value: 650), which provided a strong counter-weight. Please review the detailed factor analysis and applicant data before making a final decision."
+        },
+        "log_timestamp_utc": "2025-08-20T01:20:38.090810"
+    },
+    {
+        "loan_application": {
+            "ssn_last4": "1234",
+            "loan_amnt": 40000.0,
+            "term": "60 months",
+            "int_rate": 14,
+            "installment": 930.73,
+            "grade": "B",
+            "emp_length": "6 years",
+            "home_ownership": "MORTGAGE",
+            "annual_inc": 119998.0,
+            "verification_status": "Verified",
+            "purpose": "debt_consolidation",
+            "dti": 14.31,
+            "pub_rec": 0,
+            "revol_bal": 15686.0,
+            "revol_util": 58.3,
+            "total_acc": 25,
+            "applicant_name": "Max",
+            "dob": "1991-07-11",
+            "address_street": "95 Morgan St",
+            "address_apt": "APT 5K",
+            "address_city": "Stamford",
+            "address_county": "Fairfield",
+            "address_state": "Connecticut",
+            "address_zip": "06905",
+            "employment_status": "Employed",
+            "employer": "Infosys",
+            "employer_address": "Stamford",
+            "existing_monthly_debt": 500.0,
+            "fico_range_low": 720,
+            "fico_range_high": 724,
+            "inquiries_6m": 1,
+            "revolving_balance": 15686.0,
+            "revolving_utilization": 58.3,
+            "delinquencies_2y": 0,
+            "public_record_bankruptcies": 0,
+            "total_accounts": 25,
+            "verified_income": 86339,
+            "tax_form_type": "W2",
+            "open_acc": 0
+        },
+        "document_extracted": {},
+        "decision": "Approved",
+        "risk_score_probability": 0.24007730185985565,
+        "explanation": {
+            "decision": "Approved",
+            "recommendation_label": "Approved",
+            "risk_score": 0.24007730185985565,
+            "positive_factors": [
+                {
+                    "factor": "Interest Rate",
+                    "value": "14",
+                    "impact": 15.484722935205669
+                },
+                {
+                    "factor": "Purpose",
+                    "value": "debt_consolidation",
+                    "impact": 1.0862050340617353
+                },
+                {
+                    "factor": "Delinq 2Yrs",
+                    "value": "N/A",
+                    "impact": 0.9551780662796421
+                }
+            ],
+            "negative_factors": [
+                {
+                    "factor": "Debt-to-Income Ratio",
+                    "value": "14.31",
+                    "impact": 25.650946587581625
+                },
+                {
+                    "factor": "FICO Score",
+                    "value": "720",
+                    "impact": 12.64351476036698
+                },
+                {
+                    "factor": "Revolving Utilization",
+                    "value": "58.3",
+                    "impact": 9.851613325968202
+                }
+            ],
+            "summary": "The AI model's final recommendation is **APPROVED** with a calculated default risk of **24.01%**. The decision was primarily driven by strong positive credit factors that significantly outweigh the risks. The most significant factor was the applicant's **debt-to-income ratio** (value: 14.31), which accounted for 25.7% of the decision weight. This was balanced by the **interest rate** (value: 14), which provided a strong counter-weight. Please review the detailed factor analysis and applicant data before making a final decision."
+        },
+        "log_timestamp_utc": "2025-08-20T21:14:07.126517"
+    },
+    {
+        "loan_application": {
+            "ssn_last4": "1234",
+            "loan_amnt": 30000.0,
+            "term": "60 months",
+            "int_rate": 14,
+            "installment": 698.05,
+            "grade": "B",
+            "emp_length": "7 years",
+            "home_ownership": "RENT",
+            "annual_inc": 120000.0,
+            "verification_status": "Verified",
+            "purpose": "debt_consolidation",
+            "dti": 11.98,
+            "pub_rec": 0,
+            "revol_bal": 15686.0,
+            "revol_util": 58.3,
+            "total_acc": 25,
+            "applicant_name": "Kiran",
+            "dob": "1990-07-20",
+            "address_street": "65 Prospect St",
+            "address_apt": "APT 2B",
+            "address_city": "Stamford",
+            "address_county": "Fairfield",
+            "address_state": "Connecticut",
+            "address_zip": "06901",
+            "employment_status": "Employed",
+            "employer": "Infosys",
+            "employer_address": "Stamford, CT",
+            "existing_monthly_debt": 500.0,
+            "fico_range_low": 720,
+            "fico_range_high": 724,
+            "inquiries_6m": 1,
+            "revolving_balance": 15686.0,
+            "revolving_utilization": 58.3,
+            "delinquencies_2y": 0,
+            "public_record_bankruptcies": 0,
+            "total_accounts": 25,
+            "verified_income": 94188,
+            "tax_form_type": "W2",
+            "open_acc": 0
+        },
+        "document_extracted": {},
+        "decision": "Manual Review",
+        "risk_score_probability": 0.392336368560791,
+        "explanation": {
+            "decision": "Manual Review",
+            "recommendation_label": "Leaning Approve",
+            "risk_score": 0.392336368560791,
+            "positive_factors": [
+                {
+                    "factor": "Interest Rate",
+                    "value": "14",
+                    "impact": 21.75757231043184
+                },
+                {
+                    "factor": "Loan Amount",
+                    "value": "30000.0",
+                    "impact": 8.387883892228782
+                },
+                {
+                    "factor": "Delinq 2Yrs",
+                    "value": "N/A",
+                    "impact": 1.7995455213251577
+                }
+            ],
+            "negative_factors": [
+                {
+                    "factor": "FICO Score",
+                    "value": "720",
+                    "impact": 15.4648535053489
+                },
+                {
+                    "factor": "Debt-to-Income Ratio",
+                    "value": "11.98",
+                    "impact": 12.184328133187547
+                },
+                {
+                    "factor": "Revolving Utilization",
+                    "value": "58.3",
+                    "impact": 11.0222586051987
+                }
+            ],
+            "summary": "The AI model's final recommendation is **LEANING APPROVE** with a calculated default risk of **39.23%**. The risk score falls into a moderate range, indicating a mix of positive and negative factors that require underwriter attention. The model leans towards approval, but key risk factors prevent a fully automated decision. The most significant factor was the applicant's **fico score** (value: 720), which accounted for 15.5% of the decision weight. This was balanced by the **interest rate** (value: 14), which provided a strong counter-weight. Please review the detailed factor analysis and applicant data before making a final decision."
+        },
+        "log_timestamp_utc": "2025-09-22T23:19:09.228125"
+    },
+    {
+        "loan_application": {
+            "ssn_last4": "1234",
+            "loan_amnt": 15000.0,
+            "term": "36 months",
+            "int_rate": 14,
+            "installment": 512.66,
+            "grade": "B",
+            "emp_length": "7 years",
+            "home_ownership": "RENT",
+            "annual_inc": 100000.0,
+            "verification_status": "Verified",
+            "purpose": "debt_consolidation",
+            "dti": 18.15,
+            "pub_rec": 0,
+            "revol_bal": 15686.0,
+            "revol_util": 58.3,
+            "total_acc": 25,
+            "applicant_name": "John Smith",
+            "dob": "1989-06-14",
+            "address_street": "83 Morgan St",
+            "address_apt": "APT 5G",
+            "address_city": "Stamford",
+            "address_county": "Fairfield",
+            "address_state": "Connecticut",
+            "address_zip": "06905",
+            "employment_status": "Employed",
+            "employer": "Elise AI",
+            "employer_address": "Hoyt St, Stamford",
+            "existing_monthly_debt": 1000.0,
+            "fico_range_low": 720,
+            "fico_range_high": 724,
+            "inquiries_6m": 1,
+            "revolving_balance": 15686.0,
+            "revolving_utilization": 58.3,
+            "delinquencies_2y": 0,
+            "public_record_bankruptcies": 0,
+            "total_accounts": 25,
+            "verified_income": 89203,
+            "tax_form_type": "W2",
+            "open_acc": 0
+        },
+        "document_extracted": {},
+        "decision": "Manual Review",
+        "risk_score_probability": 0.41702234745025635,
+        "explanation": {
+            "decision": "Manual Review",
+            "recommendation_label": "Leaning Approve",
+            "risk_score": 0.41702234745025635,
+            "positive_factors": [
+                {
+                    "factor": "Interest Rate",
+                    "value": "14",
+                    "impact": 17.447435787914344
+                },
+                {
+                    "factor": "Loan Amount",
+                    "value": "15000.0",
+                    "impact": 13.636084896010786
+                },
+                {
+                    "factor": "Installment",
+                    "value": "512.66",
+                    "impact": 2.3555382395770574
+                }
+            ],
+            "negative_factors": [
+                {
+                    "factor": "FICO Score",
+                    "value": "720",
+                    "impact": 18.794992416799396
+                },
+                {
+                    "factor": "Verification Status",
+                    "value": "Verified",
+                    "impact": 9.102479238764971
+                },
+                {
+                    "factor": "Inquiries Last 6 Months",
+                    "value": "N/A",
+                    "impact": 8.078622324137221
+                }
+            ],
+            "summary": "The AI model's final recommendation is **LEANING APPROVE** with a calculated default risk of **41.70%**. The risk score falls into a moderate range, indicating a mix of positive and negative factors that require underwriter attention. The model leans towards approval, but key risk factors prevent a fully automated decision. The most significant factor was the applicant's **fico score** (value: 720), which accounted for 18.8% of the decision weight. This was balanced by the **interest rate** (value: 14), which provided a strong counter-weight. Please review the detailed factor analysis and applicant data before making a final decision."
+        },
+        "log_timestamp_utc": "2025-09-23T05:24:27.736521"
+    },
+    {
+        "loan_application": {
+            "ssn_last4": "1234",
+            "loan_amnt": 40000.0,
+            "term": "60 months",
+            "int_rate": 13.5,
+            "installment": 920.39,
+            "grade": "B",
+            "emp_length": "8 years",
+            "home_ownership": "RENT",
+            "annual_inc": 120000.0,
+            "verification_status": "Verified",
+            "purpose": "debt_consolidation",
+            "dti": 19.2,
+            "pub_rec": 0,
+            "revol_bal": 15686.0,
+            "revol_util": 58.3,
+            "total_acc": 25,
+            "applicant_name": "David",
+            "dob": "1987-07-23",
+            "address_street": "123 Columbia St",
+            "address_apt": "APT 2B",
+            "address_city": "Stamford",
+            "address_county": "83 Morgan St",
+            "address_state": "Connecticut",
+            "address_zip": "06901",
+            "employment_status": "Employed",
+            "employer": "Infosys",
+            "employer_address": "56 Hoyt St",
+            "existing_monthly_debt": 1000.0,
+            "fico_range_low": 720,
+            "fico_range_high": 724,
+            "inquiries_6m": 1,
+            "revolving_balance": 15686.0,
+            "revolving_utilization": 58.3,
+            "delinquencies_2y": 0,
+            "public_record_bankruptcies": 0,
+            "total_accounts": 25,
+            "verified_income": 81138,
+            "tax_form_type": "W2",
+            "open_acc": 0
+        },
+        "document_extracted": {},
+        "decision": "Manual Review",
+        "risk_score_probability": 0.45710891485214233,
+        "explanation": {
+            "decision": "Manual Review",
+            "recommendation_label": "Leaning Approve",
+            "risk_score": 0.45710891485214233,
+            "positive_factors": [
+                {
+                    "factor": "Interest Rate",
+                    "value": "13.5",
+                    "impact": 15.068682835994204
+                },
+                {
+                    "factor": "Installment",
+                    "value": "920.39",
+                    "impact": 9.785300201011399
+                },
+                {
+                    "factor": "Loan Amount",
+                    "value": "40000.0",
+                    "impact": 7.803661051409307
+                }
+            ],
+            "negative_factors": [
+                {
+                    "factor": "FICO Score",
+                    "value": "720",
+                    "impact": 18.444118724246383
+                },
+                {
+                    "factor": "Verification Status",
+                    "value": "Verified",
+                    "impact": 8.431355972049351
+                },
+                {
+                    "factor": "Inquiries Last 6 Months",
+                    "value": "N/A",
+                    "impact": 6.474176351194677
+                }
+            ],
+            "summary": "The AI model's final recommendation is **LEANING APPROVE** with a calculated default risk of **45.71%**. The risk score falls into a moderate range, indicating a mix of positive and negative factors that require underwriter attention. The model leans towards approval, but key risk factors prevent a fully automated decision. The most significant factor was the applicant's **fico score** (value: 720), which accounted for 18.4% of the decision weight. This was balanced by the **interest rate** (value: 13.5), which provided a strong counter-weight. Please review the detailed factor analysis and applicant data before making a final decision."
+        },
+        "log_timestamp_utc": "2025-11-10T16:47:11.695874"
     }
 ]

@@ -646,15 +646,44 @@ export default function App() {
         }
     };
 
+    // --- THIS IS THE CORRECTED SECTION ---
+    // The incorrect 'return' block has been removed.
+    // This is now the ONLY return statement for the App component.
     return (
-        <div>
+        // 1. We wrap everything in a flex-col container
+        <div className="min-h-screen flex flex-col bg-gray-100">
+            
+            {/* 2. This is your new RIAA Logo Header */}
+            <header className="bg-white shadow-sm">
+                <div className="flex justify-center items-center py-4">
+                    <img 
+                        src="/riaa.png" // Assumes logo is in 'frontend/public/riaa.png'
+                        alt="RIAA Logo" 
+                        className="h-12" // You can adjust the height
+                    />
+                </div>
+            </header>
+
+            {/* 3. This is the "DEV TOGGLE" bar from your original file */}
             <div className="bg-gray-800 text-white p-2 text-center text-xs shadow-md">
                 <span className="font-bold">DEV TOGGLE:</span>
                 <button onClick={() => setView('customer')} className={`mx-2 px-2 py-1 rounded ${view === 'customer' ? 'bg-indigo-500' : 'bg-gray-600'}`}>Customer</button>
                 <button onClick={() => setView('configurations')} className={`mx-2 px-2 py-1 rounded ${view === 'configurations' ? 'bg-indigo-500' : 'bg-gray-600'}`}>Config</button>
                 <button onClick={() => setView('underwriter')} className={`mx-2 px-2 py-1 rounded ${view === 'underwriter' ? 'bg-indigo-500' : 'bg-gray-600'}`}>Underwriter</button>
             </div>
-            {renderView()}
+
+            {/* 4. This 'main' section now grows to fill the space */}
+            <main className="flex-grow">
+                {renderView()}
+            </main>
+
+            {/* 5. This is your new footer */}
+            <footer className="text-center py-4 bg-gray-200">
+                <p className="text-base text-gray-600">
+                    Powered by RIAA
+                </p>
+            </footer>
         </div>
     );
+    // --- END OF CORRECTED SECTION ---
 }

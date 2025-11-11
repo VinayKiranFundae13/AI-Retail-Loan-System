@@ -17,7 +17,6 @@ imbalanced-learn
 pandas
 numpy
 joblib
-great-expectations
 
 # Database & Storage
 sqlalchemy

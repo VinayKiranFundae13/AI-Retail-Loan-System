@@ -1,9 +1,9 @@
 {
   "decision_thresholds": {
-    "approve_below": 0.3,
-    "decline_above": 0.7
+    "approve_below": 0.35,
+    "decline_above": 0.74
   },
   "mock_data_defaults": {
-    "int_rate": 14
+    "int_rate": 13.5
   }
 }

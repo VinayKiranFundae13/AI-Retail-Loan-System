@@ -54,8 +54,5 @@ workflow.add_edge("explainability", "supervisor")
 workflow.add_edge("compliance", "supervisor")
 
 # Compile the workflow.
-# Pass the database session into the data_ingestion_agent when the graph is invoked.
-# We use partial to pre-fill the 'db' argument of the agent.
-# NOTE: This requires a small change in api.py to pass `db` in the initial state.
 app = workflow.compile()
 print("LangGraph workflow compiled with final architecture.")
